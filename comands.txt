@@ -1,0 +1,107 @@
+gabrieljavier@20209568:~/Desktop$ history
+    1  history
+    2  sudo su
+    3  lsblk
+    4  df -h
+    5  sudon shutdown now
+    6  sudo shutdown now
+    7  apt-cache policy 
+    8  clear
+    9  sudo apt update 
+   10  sudo apt upgrade -y
+   11  apt-cache policy
+   12  sudo add-apt-repository ppa:bashtop-monitor/bashtop -y
+   13  sudo apt update 
+   14  sudo add-apt-repository universe
+   15  sudo add-apt-repository --remove ppa:bashtop-monitor/bashtop -y
+   16  sudo apt update
+   17  sudo apt install bashtop -y
+   18  bashtop
+   19  sudo apt purge bashtop -y
+   20  sudo apt autoremove --purge -y 
+   21  clear
+   22  crontab -e
+   23  sudo crontab -l
+   24  clear
+   25  cleare
+   26  clear
+   27  sudo apt update
+   28  sudo apt upgrade -y 
+   29  sudo apt-cache policy
+   30  sudo add-apt-repository universe
+   31  sudo apt install bashtop
+   32  bashtop
+   33  sudo apt purge bashtop -y
+   34  sudo apt autoremove --purge -y
+   35  bashtop
+   36  sudo crontab -e
+   37  journalctl -u cron | tail -n 20
+   38  sudo crontab ls
+   39  sudo crontab -l
+   40  sudo crontab -e
+   41  ls /tmp
+   42  Bash
+   43  clear
+   44  ls /tmp
+   45  echo "rm -rf /tmp/" | at now + 1 minute
+   46  sudo apt intall at
+   47  sudo apt install at
+   48  echo "rm -rf /tmp/" | at now + 1 minute
+   49  ls /tmp
+   50  sudo echo "rm -rf /tmp/" | at now + 1 minute
+   51  ls /tmp
+   52  lsblk
+   53  sudo mkfs.ext4 /dev/nvme0n1
+   54  mkdir -p ~/Desktop/nvme0n1
+   55  sudo mount /dev/nvme0n1 ~/Desktop/nvme0n1
+   56  touch ~/Desktop/nvme0n1/AdrianAlcantara.txt
+   57  sudo touch ~/Desktop/nvme0n1/AdrianAlcantara.txt
+   58  sudo unmount /dev/nvme0n1 
+   59  sudo umount /dev/nvme0n1 
+   60  ls /mnt
+   61  lsblk
+   62  sudo mount /dev/nvme0n1 /mnt
+   63  ls /mnt
+   64  sudo mkfs.ext4 /dev/nvme0n1
+   65  sudo umount /dev/nvme0n1 
+   66  sudo mkfs.ext4 /dev/nvme0n1
+   67  clear
+   68  sudo apt update
+   69  sudo apt upgrade -y
+   70  sudo apt-cache policy
+   71  sudo add-apt-repository universe
+   72  sudo apt update
+   73  sudo apt install bashtop
+   74  bashtop
+   75  sudo apt purge bashtop -y
+   76  sudo apt autoremove --purge -y 
+   77  bashtop\
+   78  bashtop
+   79  sudo crontab -e
+   80  sudo crontab -l
+   81  clear
+   82  ls /tmp
+   83  sudo echo "rm -rf /tmp/* | at now 
+   84  sudo echo "rm -rf /tmp/* | at now + 1 minute
+   85  sudo echo "rm -rf /tmp/* | at now +1 minute
+   86  history
+   87  sudo echo "rm -rf /tmp/" | at now + 1 minute
+   88  ls /tmp
+   89  lsblk
+   90  sudo mkfs.ext4 /dev/nvme0n1
+   91  mkdir -p ~/Desktop/nvme0n1
+   92  sudo mount /dev/nvme0n1 ~/Desktop/nvme0n1/
+   93  sudo touch ~/Desktop/nvme0n1/AdrianAlcantara.txt 
+   94  cd Desktop/\
+   95  cd Desktop
+   96  ls
+   97  cd nvme0n1/
+   98  ls
+   99  sudo umount ~/Desktop/nvme0n1 
+  100  cd ..\
+  101  cd ..
+  102  ls
+  103  sudo umount ~/Desktop/nvme0n1 
+  104  sudo mount /dev/nvme0n1 /mnt
+  105  ls /mnt
+  106  history
